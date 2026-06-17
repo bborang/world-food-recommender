@@ -1,0 +1,7 @@
+{
+  "유럽":    ["Italian", "French", "British", "Greek", "Spanish", "Polish", "Portuguese", "Irish", "Croatian", "Dutch", "Russian", "Ukrainian"],
+  "아시아":  ["Japanese", "Chinese", "Indian", "Thai", "Vietnamese", "Malaysian", "Filipino"],
+  "아메리카":["American", "Mexican", "Canadian", "Jamaican"],
+  "아프리카":["Moroccan", "Kenyan", "Egyptian", "Tunisian"],
+  "중동":    ["Turkish"]
+}
